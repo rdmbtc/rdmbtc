@@ -1,105 +1,92 @@
-# Hi, I'm Dr RDM! 👨‍💻  
-<p align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30">
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rdmbtc&label=Profile%20Views&color=0e75b6&style=flat" alt="dr-rdm" />
-</p>
+# Hey, I'm RDM 👋
 
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?lines=Web3+Developer;Smart+Contracts+Expert;React+%26+dApps+Enthusiast;Testnet+Hunter;Always+Exploring+New+Tech&center=true&width=380&height=45">
-  </a>
-</p>
+**Full-stack & Web3 developer — clean, modern web products, shipped with care.**
 
----
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=520&lines=React+%C2%B7+TypeScript+%C2%B7+Solidity;dApps%2C+games+%26+AI+agents;Building+on+Arc%2C+Monad+%26+beyond;therdm.dev" alt="Typing SVG" />
+</a>
 
-### About Me  
-<samp>  
-I’m Dr RDM, a passionate Web3 developer specializing in smart contracts, React, and decentralized applications (dApps). I thrive on building and testing projects in testnets, exploring the cutting edge of blockchain technology. With 2k followers on YouTube (@rdmbtc), I love sharing my journey and knowledge with the community.  
-</samp>
+<br/>
 
----
+<a href="https://therdm.dev"><img src="https://img.shields.io/badge/Portfolio-therdm.dev-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://x.com/rdmnad"><img src="https://img.shields.io/badge/X-@rdmnad-0b0d12?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+<a href="https://www.youtube.com/@rdmdev"><img src="https://img.shields.io/badge/YouTube-@rdmdev-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+<a href="https://www.linkedin.com/in/natlusrun"><img src="https://img.shields.io/badge/LinkedIn-natlusrun-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
-## 🔥 Streak Stats  
+<img src="https://komarev.com/ghpvc/?username=rdmbtc&label=Profile%20views&color=8b5cf6&style=flat" alt="Profile views" />
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=rdmbtc)](https://git.io/streak-stats)
+</div>
 
 ---
 
-## 🛠️ My Favorite Tools  
+## 🧭 About
 
-### 👨‍💻 Programming Languages  
-<p>
-  <a href="#"><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript%20-%23F7DF1E.svg?logo=javascript&logoColor=black"></a>
-  <a href="#"><img alt="Solidity" src="https://img.shields.io/badge/Solidity%20-%23363636.svg?logo=solidity&logoColor=white"></a>
-  <a href="#"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript%20-%23007ACC.svg?logo=typescript&logoColor=white"></a>
-  <a href="#"><img alt="CSS" src="https://img.shields.io/badge/CSS%20-%231572B6.svg?logo=css3&logoColor=white"></a>
-</p>
+I build fast, considered interfaces and dApps — from prediction markets and payment agents to on-chain games. I love shipping on testnets early, exploring new chains, and sharing the journey on [YouTube](https://www.youtube.com/@rdmdev).
 
-### 🧰 Frameworks and Libraries  
-<p>
-  <a href="#"><img alt="React" src="https://img.shields.io/badge/React%20-%2320232a.svg?logo=react&logoColor=%2361DAFB"></a>
-  <a href="#"><img alt="Vite" src="https://img.shields.io/badge/Vite%20-%23646CFF.svg?logo=vite&logoColor=white"></a>
-  <a href="#"><img alt="ethers.js" src="https://img.shields.io/badge/ethers.js%20-%233C3C3D.svg?logo=ethereum&logoColor=white"></a>
-  <a href="#"><img alt="Web3.js" src="https://img.shields.io/badge/Web3.js%20-%23F16822.svg?logo=web3.js&logoColor=white"></a>
-  <a href="#"><img alt="Node.js" src="https://img.shields.io/badge/Node.js%20-%2343853D.svg?logo=node.js&logoColor=white"></a>
-  <a href="#"><img alt="Hardhat" src="https://img.shields.io/badge/Hardhat%20-%23F5A97F.svg?logo=hardhat&logoColor=white"></a>
-</p>
+- 🔭 Currently building on **Arc Testnet** and **Monad**
+- ⚡ ~50 public repos — most of them live and deployed
+- 🟢 Available for freelance & collabs — **[therdm.dev](https://therdm.dev)**
 
-### 🗄️ Databases and Cloud Hosting  
-<p>
-  <a href="#"><img alt="IPFS" src="https://img.shields.io/badge/IPFS%20-%2365C2CB.svg?logo=ipfs&logoColor=white"></a>
-  <a href="#"><img alt="MongoDB" src="https://img.shields.io/badge/MongoDB%20-%2347A248.svg?logo=mongodb&logoColor=white"></a>
-  <a href="#"><img alt="Firebase" src="https://img.shields.io/badge/Firebase%20-%23FFCA28.svg?logo=firebase&logoColor=black"></a>
-</p>
+## 🚀 Featured Builds
 
-### 💻 Software and Tools  
-<p>
-  <a href="#"><img alt="VS Code" src="https://img.shields.io/badge/VS%20Code%20-%23007ACC.svg?logo=visual-studio-code&logoColor=white"></a>
-  <a href="#"><img alt="Git" src="https://img.shields.io/badge/Git%20-%23F05033.svg?logo=git&logoColor=white"></a>
-  <a href="#"><img alt="Postman" src="https://img.shields.io/badge/Postman%20-%23FF6C37.svg?logo=postman&logoColor=white"></a>
-  <a href="#"><img alt="Chrome" src="https://img.shields.io/badge/Chrome%20-%234285F4.svg?logo=google-chrome&logoColor=white"></a>
-</p>
+| Project | What it is | Stack | Live |
+|---|---|---|---|
+| **[Puls](https://github.com/rdmbtc/Puls)** | Mobile-first prediction market on Arc Testnet — Google sign-in → Circle MPC wallet → trade predictions with USDC as gas | Flutter · Circle Wallets | [pulsmarket.tech](https://pulsmarket.tech) |
+| **[BobArcPay](https://github.com/rdmbtc/bob)** | AI payment agent — send testnet USDC by replying to a tweet with `@bobarcpay send 20 usdc` | TypeScript · Circle Wallets | [bobarcpay.vercel.app](https://bobarcpay.vercel.app) |
+| **[MonDefense](https://github.com/rdmbtc/MonDefense)** | Tower defense game built for Monad Mission 7 with on-chain score submission | JavaScript · Canvas | [mondefense.vercel.app](https://mondefense.vercel.app) |
+| **[Hivemind](https://github.com/rdmbtc/Hivemind)** | Collective intelligence platform — AI agents synthesize community discussions into consensus reports | React · TypeScript | [hivemind-theta.vercel.app](https://hivemind-theta.vercel.app) |
+| **[Portfolio](https://github.com/rdmbtc/portfolio)** | This-very-website: scroll-driven frame sequences, GSAP + Lenis, TanStack Start | React 19 · Tailwind v4 | [therdm.dev](https://therdm.dev) |
 
----
+<div align="right"><a href="https://github.com/rdmbtc?tab=repositories">→ all repos</a></div>
 
-## 📊 GitHub Stats  
+## 🛠️ Stack
 
-<details> 
-  <summary>💻 GitHub Profile Stats</summary>  
-  <br/>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img alt="Dr RDM's Github Stats" src="https://github-readme-stats.vercel.app/api?username=rdmbtc&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866" height="192px"/>
-  </a>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img alt="Dr RDM's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rdmbtc&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866" height="192px"/>
-  </a>
-  <br/>
-  <b>Note:</b> Top languages reflect my public code and not necessarily my full skill set.
-</details>
+**Languages**
 
-<details>
-  <summary>⚡ Recent GitHub Activity</summary>  
-  <br/>
-  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img alt="Dr RDM's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=rdmbtc&bg_color=1F222E&color=F8D866&line=F85D7F&point=FFFFFF&hide_border=true" />
-  </a>
-</details>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 
----
+**Frontend & frameworks**
 
-## 🙋‍♂️ Let’s Connect  
+![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 
-<p align="center">
-  <a href="https://www.youtube.com/@rdmbtc" target="_blank"><img src="https://img.icons8.com/bubbles/50/000000/youtube.png" alt="YouTube"/></a>
-  <a href="https://github.com/rdmbtc" target="_blank"><img src="https://img.icons8.com/bubbles/50/000000/github.png" alt="GitHub"/></a>
-</p>
+**Web3 & backend**
+
+![ethers.js](https://img.shields.io/badge/ethers.js-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
+![Hardhat](https://img.shields.io/badge/Hardhat-FFF100?style=flat-square&logo=hardhat&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=nodedotjs&logoColor=white)
+![Bun](https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![IPFS](https://img.shields.io/badge/IPFS-65C2CB?style=flat-square&logo=ipfs&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+## 📊 Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=rdmbtc&show_icons=true&count_private=true&hide_border=true&bg_color=0b0d12&title_color=8b5cf6&icon_color=ec4899&text_color=c9d1d9" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rdmbtc&layout=compact&langs_count=8&hide_border=true&bg_color=0b0d12&title_color=8b5cf6&text_color=c9d1d9" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com/?user=rdmbtc&hide_border=true&background=0b0d12&ring=8b5cf6&fire=ec4899&currStreakLabel=8b5cf6" alt="GitHub streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rdmbtc&bg_color=0b0d12&color=8b5cf6&line=ec4899&point=ffffff&hide_border=true&area=true&area_color=8b5cf6" alt="Activity graph" />
+
+</div>
 
 ---
 
-## 🏆 Achievements  
-[![@dr-rdm's Holopin board](https://holopin.me/rdmbtc)](https://holopin.io/@rdmbtc)
+<div align="center">
 
----
+**Have an idea? Let's build it.** → [therdm.dev](https://therdm.dev)
+
+</div>
