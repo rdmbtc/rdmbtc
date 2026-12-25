@@ -35,10 +35,7 @@
 I run **[Dr RDM (`@rdmdev`)](https://www.youtube.com/@rdmdev)** — a YouTube channel dedicated to **open-source projects, developer tools, and real-world software reviews**. I install tools, test them live, and show developers what is actually worth using.
 
 ### 📺 Latest Videos
-<!-- Автообновляется через GitHub Actions (.github/workflows/youtube.yml) -->
-<!-- YOUTUBE:START -->
-_Videos will appear here automatically after the first GitHub Actions run._
-<!-- YOUTUBE:END -->
+https://www.youtube.com/@rdmdev/videos
 
 > **Built an Open Source tool or project you want featured?**
 > Pitch it for a video review — DM me on Telegram **[@therdm](https://t.me/therdm)** or send an email to **[rdmstack@gmail.com](mailto:rdmstack@gmail.com)**.
